@@ -1,18 +1,27 @@
 {
   "extends": ["@fmmenchi/stylelint-config"],
-  "plugins": ["stylelint-declaration-strict-value"],
-  "rules": {
-    "scale-unlimited/declaration-strict-value": [
-      ["/color$/", "fill", "stroke"],
-      {
-        "ignoreValues": [
-          "currentColor",
-          "inherit",
-          "transparent",
-          "initial",
-          "unset"
+  "overrides": [
+    {
+      "files": ["libs/ui/src/**/*.module.css"],
+      "extends": ["@fmmenchi/stylelint-config/tokens"]
+    },
+    {
+      "files": ["**/!(*.module).css", "apps/**/*.module.css"],
+      "plugins": ["stylelint-declaration-strict-value"],
+      "rules": {
+        "scale-unlimited/declaration-strict-value": [
+          ["/color$/", "fill", "stroke"],
+          {
+            "ignoreValues": [
+              "currentColor",
+              "inherit",
+              "transparent",
+              "initial",
+              "unset"
+            ]
+          }
         ]
       }
-    ]
-  }
+    }
+  ]
 }

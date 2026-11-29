@@ -44,8 +44,12 @@ there, not here. Their READMEs in `node_modules` say what this repo still owns.
   do not add them back, even if an `nx migrate` suggests it. A project with JSX spreads
   `eslint.react.mjs`, never `nx.configs['flat/react']`: on ESLint 10 that preset drops
   their rules and all but two `react-hooks` ones.
+- **Stylelint tokens**: `/tokens` applies to the component CSS in `libs/ui`; every other
+  file keeps the local colour rule. That rule must stay in its own override, out of the
+  ui modules: a rule written directly beats one an override `extends`, so at the root
+  it silently switches off the font half of `/tokens`. `files` ignores `!` negation.
 - **Local on purpose**: module boundaries, ignores, the Tailwind raw-colour rule, and
-  the colour-token rule in `.stylelintrc.json`.
+  that colour rule.
 
 ## TypeScript 7 alongside 6
 
