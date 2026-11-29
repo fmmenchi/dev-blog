@@ -113,6 +113,9 @@
     "test": {
       "dependsOn": ["^build"]
     },
+    "lint": {
+      "inputs": ["...", "{workspaceRoot}/eslint.react.mjs"]
+    },
     "typecheck": {
       "inputs": [
         "...",

@@ -48,3 +48,11 @@ overrides:
   axios: '^1.20.0'
   smol-toml: '^1.7.1'
   basic-ftp: '^6.2.1'
+
+# eslint-plugin-react and -jsx-a11y have no release declaring eslint 10. They run on it
+# through `@eslint/compat` (eslint.react.mjs), so the unmet peer is expected. Scoped to
+# these two, and retired with that adapter.
+peerDependencyRules:
+  allowedVersions:
+    'eslint-plugin-react>eslint': '10'
+    'eslint-plugin-jsx-a11y>eslint': '10'
