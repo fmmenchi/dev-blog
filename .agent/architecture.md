@@ -33,6 +33,20 @@ Tags in each project's `package.json` `nx.tags`; constraints in the root
 When you add a lib, tag it and extend the constraints — do not add an untagged
 project.
 
+## Shared lint and format configs
+
+The rules come from shared-platform: `@fmmenchi/eslint-config`,
+`@fmmenchi/stylelint-config` and `@fmmenchi/prettier-config`. Change a shared rule
+there, not here. Their READMEs in `node_modules` say what this repo still owns.
+
+- **ESLint 10**: `eslint-plugin-react` and `-jsx-a11y` have no ESLint 10 release. The
+  adapter lives in `@fmmenchi/eslint-config`, so neither plugin is in our manifest —
+  do not add them back, even if an `nx migrate` suggests it. A project with JSX spreads
+  `eslint.react.mjs`, never `nx.configs['flat/react']`: on ESLint 10 that preset drops
+  their rules and all but two `react-hooks` ones.
+- **Local on purpose**: module boundaries, ignores, the Tailwind raw-colour rule, and
+  the colour-token rule in `.stylelintrc.json`.
+
 ## TypeScript 7 alongside 6
 
 TypeScript 7 is the native compiler and ships **no programmatic API**; the tools

@@ -60,15 +60,15 @@ importers:
       '@commitlint/config-conventional':
         specifier: ^21.2.4
         version: 21.2.4
-      '@eslint/compat':
-        specifier: ^2.1.1
-        version: 2.1.1(eslint@10.16.0(jiti@2.7.0))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@fmmenchi/ci':
         specifier: ^0.2.5
         version: 0.2.5(@nx/devkit@24.1.0(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)))(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2))
+      '@fmmenchi/eslint-config':
+        specifier: ^0.0.2
+        version: 0.0.2(eslint-plugin-react-hooks@7.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))
       '@fmmenchi/nx-trivy':
         specifier: ^0.2.8
         version: 0.2.8(@nx/devkit@24.1.0(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)))(@nx/js@24.1.0(@babel/traverse@7.29.8)(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/cli@0.8.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(chokidar@5.0.0))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)))
@@ -174,15 +174,9 @@ importers:
       eslint-plugin-import-x:
         specifier: ^4.17.1
         version: 4.18.1(@typescript-eslint/utils@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2))(eslint-import-resolver-node@0.3.10)(eslint@10.16.0(jiti@2.7.0))
-      eslint-plugin-jsx-a11y:
-        specifier: 6.10.2
-        version: 6.10.2(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-playwright:
         specifier: ^2.12.2
         version: 2.12.2(eslint@10.16.0(jiti@2.7.0))
-      eslint-plugin-react:
-        specifier: 7.35.0
-        version: 7.35.0(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-react-hooks:
         specifier: 7.1.1
         version: 7.1.1(eslint@10.16.0(jiti@2.7.0))
@@ -2319,6 +2313,16 @@ packages:
     peerDependencies:
       '@nx/devkit': ^23.1.1 || ^24.0.4
       nx: ^23.1.1 || ^24.0.4
+
+  '@fmmenchi/eslint-config@0.0.2':
+    resolution:
+      {
+        integrity: sha512-qxQKyiFl3oW9GoAfXVIFwHhqh+6Dg4B6ZigJBptePmqrwc4u8/g1o9/OvU7YPzqEmgdKJY1jv2gRSUv9LOdaig==,
+        tarball: https://npm.pkg.github.com/download/@fmmenchi/eslint-config/0.0.2/cead7477f7780d7402635f2246041af4cb2f3a6a,
+      }
+    peerDependencies:
+      eslint: ^10.0.0
+      eslint-plugin-react-hooks: ^7.1.0
 
   '@fmmenchi/notify@0.0.20':
     resolution:
@@ -10329,10 +10333,10 @@ packages:
     peerDependencies:
       eslint: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0
 
-  eslint-plugin-react@7.35.0:
+  eslint-plugin-react@7.37.5:
     resolution:
       {
-        integrity: sha512-v501SSMOWv8gerHkk+IIQBkcGRGrO2nfybfj5pLxuJNFTPxxA3PSryhXTK+9pNbtkggheDdsC0E9Q8CuPk6JKA==,
+        integrity: sha512-Qteup0SqU15kdocexFNAJMvCJEfa2xUKNV4CC1xsVMrIIqEy3SQ/rqyxCWNzfrd3/ldy6HMlD2e0JDVpDg2qIA==,
       }
     engines: { node: '>=4' }
     peerDependencies:
@@ -18843,6 +18847,14 @@ snapshots:
       nx: 24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)
       tslib: 2.9.1
 
+  '@fmmenchi/eslint-config@0.0.2(eslint-plugin-react-hooks@7.1.1(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))':
+    dependencies:
+      '@eslint/compat': 2.1.1(eslint@10.16.0(jiti@2.7.0))
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-plugin-jsx-a11y: 6.10.2(eslint@10.16.0(jiti@2.7.0))
+      eslint-plugin-react: 7.37.5(eslint@10.16.0(jiti@2.7.0))
+      eslint-plugin-react-hooks: 7.1.1(eslint@10.16.0(jiti@2.7.0))
+
   '@fmmenchi/notify@0.0.20':
     dependencies:
       tslib: 2.9.1
@@ -24729,7 +24741,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-react@7.35.0(eslint@10.16.0(jiti@2.7.0)):
+  eslint-plugin-react@7.37.5(eslint@10.16.0(jiti@2.7.0)):
     dependencies:
       array-includes: 3.2.0
       array.prototype.findlast: 1.2.5
