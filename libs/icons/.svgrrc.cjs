@@ -45,6 +45,11 @@ module.exports = {
   icon: true,
   jsxRuntime: 'automatic',
   prettier: true,
+  /*
+   * SVGR formats with its own Prettier 2, which reads the shared config named in
+   * `.prettierrc` (an ES module) as `{ default: … }` and ignores it. Passed by hand.
+   */
+  prettierConfig: require('@fmmenchi/prettier-config').default,
   svgo: true,
   svgoConfig: {
     /* `plugins` REPLACES the defaults, so preset-default is re-listed by hand. */

@@ -72,6 +72,9 @@ importers:
       '@fmmenchi/nx-trivy':
         specifier: ^0.2.8
         version: 0.2.8(@nx/devkit@24.1.0(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)))(@nx/js@24.1.0(@babel/traverse@7.29.8)(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/cli@0.8.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(chokidar@5.0.0))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)))
+      '@fmmenchi/prettier-config':
+        specifier: ^0.0.2
+        version: 0.0.2(prettier@3.10.1)
       '@mdx-js/react':
         specifier: ^3.1.1
         version: 3.1.1(@types/react@19.3.0)(react@19.3.0)
@@ -2333,6 +2336,15 @@ packages:
     peerDependencies:
       '@nx/devkit': ^23.1.1 || ^24.0.4
       '@nx/js': ^23.1.1 || ^24.0.4
+
+  '@fmmenchi/prettier-config@0.0.2':
+    resolution:
+      {
+        integrity: sha512-bNd5cqS2hH9yvzIw40D5x9KQdz21X+C2uvQGzDdDkHLRAAox8xVqf83FSbts0ZhSPFs432Ang2NOPlP20Z7rGA==,
+        tarball: https://npm.pkg.github.com/download/@fmmenchi/prettier-config/0.0.2/93a7cdfd27eeff68b2742478bb347875a7073f73,
+      }
+    peerDependencies:
+      prettier: ^3.0.0
 
   '@fmmenchi/share@0.0.3':
     resolution:
@@ -18831,6 +18843,10 @@ snapshots:
       '@nx/devkit': 24.1.0(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2))
       '@nx/js': 24.1.0(@babel/traverse@7.29.8)(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/cli@0.8.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(chokidar@5.0.0))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2)(nx@24.1.0(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.23))(@swc/types@0.1.28)(@typescript/typescript6@6.0.2))(@swc/core@1.15.8(@swc/helpers@0.5.23))(@typescript/typescript6@6.0.2))
       tslib: 2.9.1
+
+  '@fmmenchi/prettier-config@0.0.2(prettier@3.10.1)':
+    dependencies:
+      prettier: 3.10.1
 
   '@fmmenchi/share@0.0.3':
     dependencies:
