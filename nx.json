@@ -114,7 +114,11 @@
       "dependsOn": ["^build"]
     },
     "lint": {
-      "inputs": ["...", "{workspaceRoot}/eslint.react.mjs"]
+      "inputs": [
+        "...",
+        "{workspaceRoot}/eslint.react.mjs",
+        { "externalDependencies": ["@fmmenchi/eslint-config"] }
+      ]
     },
     "typecheck": {
       "inputs": [
