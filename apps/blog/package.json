@@ -104,6 +104,17 @@
           "check-diagrams"
         ]
       },
+      "lint-css": {
+        "command": "stylelint \"app/**/*.css\"",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "cache": true,
+        "inputs": [
+          "{projectRoot}/app/**/*.css",
+          "{workspaceRoot}/.stylelintrc.json"
+        ]
+      },
       "sbom": {
         "executor": "@fmmenchi/nx-trivy:sbom",
         "cache": false,
