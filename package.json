@@ -36,7 +36,7 @@
     "@nx/vite": "24.1.0",
     "@nx/vitest": "24.1.0",
     "@playwright/test": "^1.65.1",
-    "@react-router/dev": "^8.4.0",
+    "@react-router/dev": "^8.5.3",
     "@svgr/cli": "^8.1.0",
     "@swc-node/register": "1.11.1",
     "@swc/core": "1.15.8",
@@ -85,13 +85,13 @@
     "@radix-ui/react-select": "^2.4.1",
     "@radix-ui/react-slot": "^1.5.0",
     "@radix-ui/react-toggle-group": "^1.2.1",
-    "@react-router/node": "^8.4.0",
-    "@react-router/serve": "^8.4.0",
+    "@react-router/node": "^8.5.3",
+    "@react-router/serve": "^8.5.3",
     "class-variance-authority": "^0.7.1",
     "isbot": "^5.2.4",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-router": "^8.4.0"
+    "react-router": "^8.5.3"
   },
   "engines": {
     "node": "^26"
