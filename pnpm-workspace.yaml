@@ -12,7 +12,7 @@ allowBuilds:
   vue-demi: true
   unrs-resolver: true
 engineStrict: true
-# pnpm 11 refuses any version published less than `minimumReleaseAge` ago — 1440 minutes
+# pnpm refuses any version published less than `minimumReleaseAge` ago — 1440 minutes
 # by default — and falls back to an older one without saying so. That is the right default
 # against a compromised release, but @fmmenchi/* is ours: we publish it and then install it
 # minutes later. The whole scope is named, not version by version: that list had to be
